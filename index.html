@@ -96,13 +96,13 @@
 
     <header>
       <div class="app-name">Grid Glide: Word Link</div>
-      <p>Developed by Vector0 &nbsp;·&nbsp; Last updated: April 17, 2025</p>
+      <p>Developed by Vector0 &nbsp;·&nbsp; Last updated: August 15, 2026</p>
     </header>
 
     <h1>Privacy Policy</h1>
 
     <div class="highlight-box">
-      <p><strong style="color:#f1f5f9;">Short version:</strong> Grid Glide does not collect your name, email address, or any personally identifiable information. Game data (scores, streaks, settings) is stored only on your device and never leaves it. We use Firebase Analytics solely to understand how the app is used in aggregate.</p>
+      <p><strong style="color:#f1f5f9;">Short version:</strong> Grid Glide does not collect your name, email address, or any personally identifiable information. Game data (scores, streaks, settings) is stored only on your device and never leaves it. We use Firebase Analytics solely to understand how the app is used in aggregate. If you choose to make a purchase, payment is handled entirely by our payment processors (Stripe, Square, or your app store) — we never see or store your card number.</p>
     </div>
 
     <h2>1. Who We Are</h2>
@@ -114,7 +114,7 @@
       <li>Your name, email address, or any account credentials</li>
       <li>Your location data</li>
       <li>Your contacts, photos, camera, or microphone data</li>
-      <li>Payment or financial information</li>
+      <li>Your full payment card number, CVV/security code, or bank account details — these are entered directly into our payment processor's own secure form and never reach our systems (see <a href="#purchases">Section 4</a>)</li>
       <li>Any user-generated content</li>
     </ul>
 
@@ -132,39 +132,78 @@
     </ul>
     <p>This data is aggregated and anonymous. We cannot identify you from it. Firebase Analytics is operated by Google LLC and is subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
-    <h2>4. How We Use This Information</h2>
+    <h2 id="purchases">4. Purchases and Payment Processing</h2>
+    <p>Grid Glide is free to play. Some optional extras (such as hint packs or an ad-free upgrade) may be offered as paid purchases. You are never required to buy anything, and the core game works fully without it.</p>
+
+    <p><strong style="color:#f1f5f9;">a) Who handles your payment</strong></p>
+    <p>We do not process payments ourselves. Depending on where and how you buy, your payment is handled by one of the following independent payment providers:</p>
+    <ul>
+      <li><strong>Apple App Store</strong> or <strong>Google Play</strong> — for in-app purchases made inside the mobile app</li>
+      <li><strong>Stripe</strong> — for purchases made through our web checkout</li>
+      <li><strong>Square</strong> — for purchases made through our web checkout or at in-person events</li>
+    </ul>
+    <p>Card details are entered directly into the provider's own secure payment form. That information goes to the provider, not to us. We never receive, see, or store your full card number, expiry date, CVV/security code, or bank account details.</p>
+
+    <p><strong style="color:#f1f5f9;">b) What we do receive</strong></p>
+    <p>After a purchase completes, the payment provider sends us a confirmation record so we can unlock what you bought and handle support or refunds. That record contains only:</p>
+    <ul>
+      <li>A transaction or receipt identifier</li>
+      <li>The amount, currency, and date of the purchase</li>
+      <li>Which item was purchased</li>
+      <li>Whether the payment succeeded, failed, or was refunded</li>
+      <li>For card payments: the card brand and the last four digits only</li>
+    </ul>
+    <p>If you enter an email address for a receipt, it is used solely to send you that receipt and to answer support requests about the purchase. We do not add it to a mailing list and we do not use it for marketing.</p>
+
+    <p><strong style="color:#f1f5f9;">c) What the providers collect on their own</strong></p>
+    <p>Stripe, Square, Apple, and Google are independent data controllers for the payment information you give them. To process the payment and to meet fraud-prevention and anti-money-laundering obligations, they may collect your card or bank details, billing address, device and network information (including IP address), and other data described in their own privacy policies, which are linked in <a href="#third-party">Section 6</a>. Their handling of that data is governed by their policies, not this one.</p>
+
+    <p><strong style="color:#f1f5f9;">d) Purchases and analytics</strong></p>
+    <p>We may record that a purchase occurred as an anonymous analytics event (for example, "purchase completed" with the item and amount). This event is not linked to your name, email address, or payment details.</p>
+
+    <h2>5. How We Use This Information</h2>
     <p>The analytics data described above is used exclusively to:</p>
     <ul>
       <li>Understand which features players enjoy</li>
       <li>Identify and fix crashes or performance issues</li>
       <li>Improve future versions of the app</li>
     </ul>
+    <p>Purchase records are used only to deliver what you bought, provide customer support, process refunds, prevent fraudulent transactions, and meet our tax and accounting obligations.</p>
     <p>We do not sell, rent, or share any data with advertisers or third-party marketing services.</p>
 
-    <h2>5. Third-Party Services</h2>
-    <p>The app integrates the following third-party SDK:</p>
+    <h2 id="third-party">6. Third-Party Services</h2>
+    <p>The app integrates the following third-party services:</p>
     <ul>
       <li><strong>Google Firebase Analytics</strong> — aggregate usage analytics. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Information</a></li>
+      <li><strong>Stripe</strong> — payment processing for web purchases. <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe Privacy Policy</a></li>
+      <li><strong>Square</strong> — payment processing for web and in-person purchases. <a href="https://squareup.com/legal/privacy" target="_blank" rel="noopener">Square Privacy Notice</a></li>
+      <li><strong>Apple App Store</strong> — in-app purchase billing on iOS. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
+      <li><strong>Google Play</strong> — in-app purchase billing on Android. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     </ul>
+    <p>Payment services are contacted only when you actively start a purchase. If you never make a purchase, no data is ever sent to them.</p>
     <p>No advertising SDKs, social media SDKs, or data broker integrations are used.</p>
 
-    <h2>6. Data Retention and Deletion</h2>
+    <h2>7. Data Retention and Deletion</h2>
     <p>Local game data persists on your device until you delete the app or use the in-app deletion option. To erase all locally stored data, go to <strong>Settings → Delete All Data</strong> inside the app. This action is immediate and irreversible.</p>
     <p>Analytics data retained by Firebase follows Google's standard retention policies. We do not have the ability to delete individual analytics records because they are not linked to any personal identifier.</p>
+    <p>Purchase records are kept for as long as tax, accounting, and consumer-protection law requires us to keep them — typically seven years — even if you delete the app. We cannot delete these records on request, because we are legally required to retain them. Any receipt email address held alongside them is deleted once that retention period ends. The payment providers keep their own copy of the transaction under their own retention policies.</p>
 
-    <h2>7. Children's Privacy</h2>
-    <p>Grid Glide is a general-audience word game. We do not knowingly collect any personal information from children under the age of 13 (or the applicable age in your jurisdiction). Because we do not collect personal information from any users, the app is safe for all ages in this regard. If you believe a child has provided personal information, please contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>.</p>
+    <h2>8. Children's Privacy</h2>
+    <p>Grid Glide is a general-audience word game. We do not knowingly collect any personal information from children under the age of 13 (or the applicable age in your jurisdiction). Playing the game requires no account and no personal information at all.</p>
+    <p>Purchases are intended for adults. If you are under 18, you may only make a purchase with the permission of a parent or guardian who owns the payment method. Parents can block or restrict in-app purchases through Apple's Screen Time or Google Play's parental controls. If you believe a child has made a purchase or provided personal information without permission, contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a> and we will refund the purchase where possible and delete any associated contact details.</p>
 
-    <h2>8. Data Security</h2>
+    <h2>9. Data Security</h2>
     <p>All game data is stored locally on your device and protected by your device's own security mechanisms (passcode, Face ID, etc.). We do not transmit this data over the internet. Analytics data transmitted to Firebase is encrypted in transit using industry-standard TLS.</p>
+    <p>Payment pages are served over TLS and card details are captured directly by the payment provider. Stripe, Square, Apple, and Google are certified PCI DSS Level 1 service providers, the highest level of certification available in the payments industry. Because card data never touches our systems, it cannot be exposed by a breach of ours.</p>
 
-    <h2>9. Your Rights</h2>
-    <p>Depending on where you live, you may have rights regarding your personal data under laws such as GDPR (European Union) or CCPA (California). Since we do not collect personally identifiable information, most of these rights are satisfied by default. If you have questions or requests, contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>.</p>
+    <h2>10. Your Rights</h2>
+    <p>Depending on where you live, you may have rights regarding your personal data under laws such as GDPR (European Union) or CCPA (California). Since we do not collect personally identifiable information, most of these rights are satisfied by default. If you have made a purchase, you may request a copy of the purchase record we hold, ask us to correct it, or ask us to delete the receipt email address associated with it — subject to the legal retention period described in Section 7. To exercise rights over the payment data held by Stripe, Square, Apple, or Google, contact them directly using their privacy policies linked in Section 6. If you have questions or requests, contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>.</p>
+    <p>We do not sell or share personal information as those terms are defined under the CCPA, and we do not use purchase data for automated decision-making or profiling.</p>
 
-    <h2>10. Changes to This Policy</h2>
+    <h2>11. Changes to This Policy</h2>
     <p>If we make material changes to this policy, we will update the "Last updated" date at the top of this page. Continued use of the app after changes constitutes acceptance of the revised policy. We encourage you to review this page periodically.</p>
 
-    <h2>11. Contact</h2>
+    <h2>12. Contact</h2>
     <p>For any privacy-related questions or requests:</p>
     <p>
       <strong style="color:#f1f5f9;">Vector0</strong><br />
@@ -172,7 +211,7 @@
     </p>
 
     <footer>
-      <p>© 2025 Vector0. All rights reserved. Grid Glide: Word Link.</p>
+      <p>© 2025–2026 Vector0. All rights reserved. Grid Glide: Word Link.</p>
     </footer>
 
   </div>
